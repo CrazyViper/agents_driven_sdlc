@@ -4,6 +4,10 @@ All skills are released as one bundle. Its version is stored in [VERSION](VERSIO
 
 ## [Unreleased]
 
+## [1.1.5] - 2026-12-03
+
+- On the short route, the orchestrator shows the compact CR and its summary and waits for explicit approval to implement that version. A task request alone no longer counts as approval.
+
 ## [1.1.4] - 2026-11-26
 
 - Changed the default reasoning effort from `ultra` to `max` for all 11 roles in the orchestrator's launch settings.

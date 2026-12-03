@@ -1,6 +1,6 @@
 # Executing the Approved Plan
 
-Apply this to an authorized compact CR or full package version, retaining applicable permissions and prior approvals.
+Apply this only to the version of the compact CR or full package that the user explicitly approved for implementation. Retain applicable permissions and approvals for unchanged decisions.
 
 ## Execute a Stage
 

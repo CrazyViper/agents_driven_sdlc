@@ -36,11 +36,11 @@ Replace the example with your task. If the skill is not detected, check that `~/
 
 ### 3. Answer Questions, Approve the Prototype, Then the Architecture and Plan, and Accept the Completed Work
 
-The orchestrator studies the project, asks questions to clarify the task, and takes it through these stages:
+The orchestrator studies the project and clarifies open questions. On the short route it prepares a compact change request (CR) and its summary, then goes to step 3. The full route starts at step 1.
 
 1. First, it prepares a prototype and shows it to you for approval. This stage is skipped for tasks without interface changes.
-2. After you approve the prototype, it prepares the detailed design and implementation plan, then presents them for separate approval.
-3. Only after you explicitly approve the solution and plan does it proceed with implementation, checks, and reviews.
+2. After any required prototype approval, it prepares the detailed design and implementation plan.
+3. On either route, it shows you the package and its summary, identifies the version, and waits for your explicit approval to implement that version.
 4. After the final internal review, it shows the result, the full release notes, and a link to the CR summary, then asks you to accept the result and notes together.
 
 The prototype and plan can be revised based on your feedback as many times as needed. The orchestrator moves to the next stage once you are satisfied with the result and approve it.

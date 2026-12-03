@@ -1,4 +1,4 @@
 interface:
   display_name: "Orchestrator"
   short_description: "Coordinates compact or full CR design and implementation"
-  default_prompt: "Use $orchestrator to choose a proportionate CR route and implement the agreed scope using applicable approvals. Ask questions only in chat and stop work until I answer."
+  default_prompt: "Use $orchestrator to choose the CR route and show me the versioned package and its summary. Ask questions only in chat and wait for my answers. Implement only the version I explicitly approve."
