@@ -39,8 +39,9 @@ Launch subagents with `fork_turns: none`, respecting explicit user settings. Res
 ## Choose the Route
 
 1. Use the short route for a small local change to existing behavior whose outcome, approach, and impact are clear from the request and confirmed materials. Use the full route below for substantial product or architectural uncertainty; resolve a limited question with its owner without expanding the whole process.
-2. For the short route, prepare one compact CR containing the goal, behavior delta, specific files, acceptance criteria, and sufficient checks. Reuse confirmed decisions and materials; the main agent can prepare this CR without invoking every specialist, separate design documents, a package review, new diagrams, or an HTML prototype.
-3. Present the compact CR and its separate [summary](references/cr-summary.md), preserving required approvals and permissions and using authorization already covering this scope. Obtain only missing necessary decisions or approval, then follow the [execution instructions](references/execution.md); a single small stage needs one final code review.
+2. For the short route, prepare one compact CR containing the goal, behavior delta, specific files, acceptance criteria, and sufficient checks. Reuse confirmed decisions and materials. The main agent can prepare this CR without a full set of specialists, separate design documents, an internal package review, new diagrams, or an HTML prototype.
+3. For each new or revised compact CR, show the user the package and its separate [summary](references/cr-summary.md) in chat. Identify the version and ask whether to implement it. End the turn and wait for the user's explicit approval of that version. The initial task request does not count as package approval.
+4. After approval, follow the [execution instructions](references/execution.md). When resuming the same unchanged version, reuse the user's explicit approval. A single small stage needs one final code review.
 
 When a specialist is needed on the short route, it updates only the relevant CR section using applicable existing inputs; the full-route artifact list is not a prerequisite.
 
