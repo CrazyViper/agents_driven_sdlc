@@ -4,6 +4,10 @@ All skills are released as one bundle. Its version is stored in [VERSION](VERSIO
 
 ## [Unreleased]
 
+## [1.1.6] - 2026-12-06
+
+- The orchestrator, architect, solution reviewer, code reviewer, and mediator now default to `gpt-6.2-sol`. All 11 roles use Sol with `max` reasoning effort by default.
+
 ## [1.1.5] - 2026-12-03
 
 - On the short route, the orchestrator shows the compact CR and its summary and waits for explicit approval to implement that version. A task request alone no longer counts as approval.
