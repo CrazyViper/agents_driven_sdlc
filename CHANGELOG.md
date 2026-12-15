@@ -4,6 +4,10 @@ All skills are released as one bundle. Its version is stored in [VERSION](VERSIO
 
 ## [Unreleased]
 
+## [1.1.7] - 2026-12-15
+
+- The orchestrator and all 10 subagent roles now default to `gpt-6.3-astra` with `max` reasoning effort.
+
 ## [1.1.6] - 2026-12-06
 
 - The orchestrator, architect, solution reviewer, code reviewer, and mediator now default to `gpt-6.2-sol`. All 11 roles use Sol with `max` reasoning effort by default.
